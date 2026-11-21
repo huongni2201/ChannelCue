@@ -1,0 +1,118 @@
+/* Additions on top of mock.css for elements the mock drew as <button> but the app renders as router links. */
+a.nav-button,
+a.settings-tab,
+a.service-card {
+  text-decoration: none;
+  color: inherit;
+}
+a.settings-tab.active {
+  background: var(--soft);
+  border-color: var(--line);
+}
+a.service-card:hover {
+  border-color: #aeb99a;
+}
+a:focus-visible {
+  outline: 3px solid #738d2d;
+  outline-offset: 3px;
+}
+.settings-panel .meta {
+  margin-top: 0;
+}
+.callout code {
+  font-size: 13px;
+}
+
+/* ── Typography (ui-ux-pro-max, 2026-11-21) ─────────────────────────────────────────────
+   The mock named Inter but never loaded it, so everything rendered in Arial with very tight
+   tracking and 800-weight headings, which crowds Vietnamese diacritics. Fonts are bundled
+   (offline PC, CSP blocks remote stylesheets): Be Vietnam Pro for display, Noto Sans for text. */
+:root {
+  --display: 'Be Vietnam Pro', 'Noto Sans Variable', 'Segoe UI', sans-serif;
+  --sans: 'Noto Sans Variable', 'Segoe UI', sans-serif;
+}
+body {
+  line-height: 1.55;
+  font-optical-sizing: auto;
+}
+.brand,
+.hero h1,
+.page-head h1,
+.panel-head h2,
+.settings-panel .panel-head h2,
+.settings-subhead h2,
+.worker-card h2,
+.dialog-body h2,
+.studio-heading h1,
+.metric strong {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.brand {
+  font-size: 25px;
+  letter-spacing: -0.03em;
+}
+.page-head h1 {
+  font-size: 32px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.panel-head h2 {
+  font-size: 20px;
+  line-height: 1.3;
+}
+.settings-panel .panel-head h2,
+.settings-subhead h2 {
+  font-size: 17px;
+}
+.dialog-body h3,
+.job-title,
+.detail-line b {
+  font-family: var(--display);
+  font-weight: 600;
+}
+
+/* Small text one step up; Vietnamese stacked marks need the extra height. */
+.nav-button {
+  font-size: 14.5px;
+  font-weight: 600;
+}
+.nav-label {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: #5f6256; /* was #777a6b, 4.0:1 on the sidebar */
+}
+.meta,
+.panel-head p,
+.service-card small {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.settings-tab small {
+  font-size: 12px;
+  line-height: 1.45;
+}
+.settings-tab strong {
+  font-size: 14px;
+}
+.settings-fields label,
+.detail-line {
+  font-size: 14px;
+}
+.queue th {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+.queue td {
+  font-size: 14px;
+}
+.pill {
+  font-size: 12.5px;
+}
+.btn {
+  font-weight: 650;
+}
+:root[data-theme='dark'] .nav-label {
+  color: var(--muted);
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+coverage/
+*.log
+.env
+# Browser profiles and media hold sessions and user files (ADR-0010).
+profiles/
+media/
